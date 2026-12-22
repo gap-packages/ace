@@ -3,7 +3,7 @@
 #W  CHANGES              ACE share package implementation         Greg Gamble
 ##
 
-##  More properly, this should properly be called `HISTORY'. Here, I  give  a
+##  More properly, this should be called `HISTORY'. Here, I  give  a
 ##  brief history of the evolution of the ACE share package, mainly  so  that
 ##  Alexander Hulpke and George Havas know what happened to various  elements
 ##  of the original ACE  share  package,  but  maybe  there  are  others  who
@@ -35,7 +35,7 @@ ACE share package were deprecated; they are:
 
   option `outfile'  : now use option `aceinfile'
 
-  option `messfile' : use use option `aceoutfile'
+  option `messfile' : use option `aceoutfile'
 
   `ACEinfo' record  : replaced by the `ACEData' record
                       ... this change was made because a new `InfoClass',

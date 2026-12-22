@@ -12,7 +12,7 @@ In addition, the development of PACE 1.000 & PEACE 1.000 -- which were
   `based' on ACE 3.000, and preceded ACE 3.001 -- suggested several
   `improvements' to ACE.
 
-There are no substantive changes, and ACE 3.001 is back-compatable with 
+There are no substantive changes, and ACE 3.001 is back-compatible with 
   ACE 3.000.
 The behaviour of ACE, as far as the user at any of the three interface
   levels is concerned, remains the same.
@@ -31,7 +31,7 @@ ii) The (extensive) comments in the source were `edited to enhance
 To some extent, ACE 3.001, PACE 1.000 & PEACE 1.000 were developed in
   parallel from ACE 3.000.
 Each of the changes to ACE listed below is flagged to indicate whether or
-  not is has been carried over to the current versions of PACE/PEACE as
+  not it has been carried over to the current versions of PACE/PEACE as
   well.
 The first symbol(s) is/are for PACE & the second for PEACE; "?" means don't
   know/care, "y" means yes, "n" means no, and "x" not applicable.
@@ -72,7 +72,7 @@ Of course, there are many situations where ACE could profitably change its
   the right to implement some of these in future versions and change ACE's
   name back to its original meaning.
 
-12 Aug 99 (sloppyness) :- x/y,y
+12 Aug 99 (sloppiness) :- x/y,y
 The entry for `loop' on the help screen included a spurious initial "/" in
   the argument part.
 The argument of `no' was changed from "-1/0/.." to "-1/0/1.." to more
@@ -102,7 +102,7 @@ All such usages have been removed; so that the numbers are guaranteed to be
 (In C, the field width is a *minimum*, and will be adjusted up if the 
   number is too big.)
 
-21 Sep 99 (sloppyness) :- y,y
+21 Sep 99 (sloppiness) :- y,y
 All the various "#-- xxx --" messages have been tuned so that they're all
   the same width & the text in them is central.
 
