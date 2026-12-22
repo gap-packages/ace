@@ -270,7 +270,7 @@ and *felsch 1*. To get the *felsch 1* strategy,  the  user  must  pass
 `felsch := 1'. If the user were to pass `felsch := false'  the  result
 would be the *felsch 0* strategy (since `false' is  always  translated
 to 0), i.e.~the same as how `felsch := true' would be interpreted.  We
-could protect the user more from  such  ideosyncrasies,  but  we  have
+could protect the user more from  such  idiosyncrasies,  but  we  have
 erred on the side of simplicity in order to make  the  interface  less
 vulnerable to upgrades of the {\ACE} binary.
 
@@ -328,7 +328,7 @@ and it's then a simple matter to set `ACEIgnoreUnknownDefault' back to
 the {\ACE} 3.003 default value of `true'.
 
 Warning messages regarding unknown  options  are  printed  unless  the
-`acenowarnings' (see "option acenowarnings") is passed or  the  option
+`acenowarnings' option (see "option acenowarnings") is passed or  the  option
 is ignored.
 
 To see how options are interpreted by an  {\ACE}  interface  function,
@@ -694,7 +694,7 @@ binary option `echo'. However, the `echo' option  is  handled  by  the
 to put  `echo'  in  a  standalone  script  use  the  `aceecho'  option
 following.) If `echo' is passed with the value 2 then a  list  of  the
 options (together with their values) that are set via {\ACE}  defaults
-are also echoed to the screen.
+is also echoed to the screen.
 
 \>`aceecho'{option aceecho}@{option `aceecho'}& 
 The {\ACE} binary's `echo' command.
@@ -826,7 +826,7 @@ Section~"Enumeration Style".
 The number of group relators to include in the subgroup;  
 `<val>' should be an integer greater than or equal to $-1$.
 
-It is sometimes helpful to include the group relators into the list of
+It is sometimes helpful to include the group relators in the list of
 the subgroup generators, in the sense that they are applied  to  coset
 number 1 at the start of an enumeration. A value of 0 for this  option
 turns this feature off and the (default) argument of $-1$ includes all
@@ -866,7 +866,7 @@ advantageous to  switch  to  making  definitions  from  the  preferred
 definition stack. Possible definitions  can  be  extracted  from  this
 stack in  various  ways  and  the  two  options  `pmode'  and  `psize'
 (see~"option pmode" and~"option psize"  respectively)  regulate  this.
-However it should be clearly understood that  making  all  definitions
+However it should be clearly understood that  by making  all  definitions
 from a preferred definition stack one may  violate  the  condition  of
 Mendelsohn's theorem, and the option `fill' (see~"option fill") can be
 used to avoid this.
@@ -968,7 +968,7 @@ that  the  implications  of  any  definitions/deductions  made   while
 applying coset numbers may not become apparent until much  later.  One
 way to alleviate this problem is to perform  lookaheads  occasionally;
 that is, to test the information in the table, looking for  deductions
-or  concidences.  {\ACE}  can  perform  a  lookahead  when  the  table
+or  coincidences.  {\ACE}  can  perform  a  lookahead  when  the  table
 overflows, before the compaction routine is called. Lookahead  can  be
 done using the entire table or only that part of the table  above  the
 current coset number, and it  can  be  done  R style  (scanning  coset
@@ -1130,7 +1130,7 @@ it.
 \>`path'{option path}@{option `path'}&
 Turns on path compression.
 
-To correctly  process  multiple  concidences,  a  union-find  must  be
+To correctly  process  multiple  coincidences,  a  union-find  must  be
 performed. If both path compression and weighted union are used,  then
 this can be done in essentially linear time (see, e.g., \cite{CLR90}).
 Weighted union alone, in the worst-case, is worse than linear, but  is

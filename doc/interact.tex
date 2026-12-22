@@ -78,7 +78,7 @@ represents (indexes) an already running  interactive  {\ACE}  process;
 <fgens>, a list of free generators; <rels>, a list  of  words  in  the
 generators <fgens> giving relators for a finitely presented group; and
 <sgens>, a list of subgroup generators, again expressed  as  words  in
-the free generators <fgens>. Each of <fgens>, <rels> and  <sgens>  are
+the free generators <fgens>. Each of <fgens>, <rels> and  <sgens>  is
 given in the standard {\GAP} format for finitely presented groups (See
 Chapter~"ref:Finitely  Presented  Groups"  of  the  {\GAP}   Reference
 Manual).
@@ -651,7 +651,7 @@ return the {\GAP} relators  of  the  <i>th  (or  default)  interactive
 {\ACE} process. If no relators have been  saved  for  the  interactive
 {\ACE}  process,  possibly  because  the  process  was   started   via
 `ACEStart(0);' (see~"ACEStart"), the {\ACE} process  is  interrogated,
-the  equivalent  in  {\GAP}  is  saved  and   returned.   Essentially,
+and the  equivalent  in  {\GAP}  is  saved  and   returned.   Essentially,
 `ACERelators(<i>)'     interrogates     {\ACE}     and     establishes
 `ACEData.io[<i>].args.rels',     if     necessary,     and     returns
 `ACEData.io[<i>].args.rels'. As a side-effect, if any of the remaining
@@ -665,7 +665,7 @@ return the {\GAP}  subgroup  generators  of  the  <i>th  (or  default)
 interactive {\ACE} process. If no subgroup generators have been  saved
 for the interactive {\ACE} process, possibly because the  process  was
 started via `ACEStart(0);' (see~"ACEStart"),  the  {\ACE}  process  is
-interrogated,  the  equivalent  in  {\GAP}  is  saved  and   returned.
+interrogated,  and the  equivalent  in  {\GAP}  is  saved  and   returned.
 Essentially,  `ACESubgroupGenerators(<i>)'  interrogates  {\ACE}   and
 establishes `ACEData.io[<i>].args.sgens', if  necessary,  and  returns
 `ACEData.io[<i>].args.sgens'.  As  a  side-effect,  if  any   of   the
@@ -802,7 +802,7 @@ without following up with one of the modes `ACEContinue', `ACERedo' or
 information that is obtained in {\ACE} with  `sr  :=  1'  (see~"option
 sr"), which is the ``Run Parameters'' block obtained in the  messaging
 output (observable when the `InfoLevel' of  `InfoACE'  is  set  to  at
-least 3), when `messages' (see~"option messages") is  set  a  non-zero
+least 3), when `messages' (see~"option messages") is  set  to a  non-zero
 value.
 
 *Notes:*
@@ -1029,9 +1029,9 @@ The value of <level> determines which of the three levels of {\ACE} to
 dump. (You will need to read the standalone manual to understand  what
 Levels 0, 1 and 2 are all about.) The value of <detail> determines the
 amount of detail (`<detail> = 0' means less  detail).  The  first  two
-forms of `ACEDumpVariables' (with no list argument) selects `<level> =
+forms of `ACEDumpVariables' (with no list argument) select `<level> =
 0, <detail> = 0'. The third and fourth forms  (with  a  list  argument
-containing the integer <level>) makes `<detail> = 0'. This command  is
+containing the integer <level>) make `<detail> = 0'. This command  is
 intended for gurus; the source code should be consulted  to  see  what
 the output means.
 
@@ -1052,7 +1052,7 @@ variables.
 for the <i>th (or default) process started by `ACEStart',  print,  via
 `Info' (at `InfoACE' level 1), version details of  the  {\ACE}  binary
 you are currently running, including what compiler flags were set when
-the executable was built, and also returns the version number  of  the
+the executable was built, and also return the version number  of  the
 binary as a string. Essentially the information obtained  is  what  is
 obtained via {\ACE}'s `options' option (see~"option options"), and the
 returned value is what is stored in `ACEData.version' (see~"ACEData").
@@ -1288,7 +1288,7 @@ determine the current subgroup generator list.
 for the <i>th (or  default)  interactive  {\ACE}  process  started  by
 `ACEStart', return the representative of coset <n>, where <n> must  be
 a positive integer, and add  it  to  the  subgroup  generators;  i.e.,
-equates  this  coset  with  coset  1,  the  subgroup.   `ACERedo'   is
+equate  this  coset  with  coset  1,  the  subgroup.   `ACERedo'   is
 automatically invoked.
 
 \>ACERandomCoincidences( <i>, <subindex> ) F
@@ -1530,7 +1530,7 @@ via `ACEResurrectProcess' (see~"ACEResurrectProcess").
 \>ACERead() F
 
 read a complete line of {\ACE}  output,  from  the  <i>th  or  default
-interactive {\ACE} process, if there is output to be read and  returns
+interactive {\ACE} process, if there is output to be read and  return
 `fail' otherwise. When successful, the line is returned  as  a  string
 complete with trailing newline  character.  Please  note  that  it  is
 possible to be ``too quick'' (i.e.~the return  can  be  `fail'  purely
@@ -1543,7 +1543,7 @@ finds any output at all, it waits for a complete line.
 read and return as many *complete* lines of {\ACE}  output,  from  the
 <i>th or default interactive {\ACE} process, as there are to be  read,
 *at the time of the call*, as a list  of  strings  with  the  trailing
-newlines removed and returns the empty  list  otherwise.  `ACEReadAll'
+newlines removed and return the empty  list  otherwise.  `ACEReadAll'
 also writes each line read via `Info' at `InfoACE' level  3.  Whenever
 `ACEReadAll' finds only a partial line,  it  waits  for  the  complete
 line, thus increasing the probability that it  has  captured  all  the
@@ -1555,9 +1555,9 @@ output to be had from {\ACE}.
 \>ACEReadUntil( <IsMyLine>, <Modify> ) F
 
 read complete lines of  {\ACE}  output,  from  the  <i>th  or  default
-interactive {\ACE} process, ``chomps'' them (i.e.~removes any trailing
-newline character), emits them to `Info' at  `InfoACE'  level  3,  and
-applies the function <Modify> (where <Modify>  is  just  the  identity
+interactive {\ACE} process, ``chomp'' them (i.e.~removes any trailing
+newline character), emit them to `Info' at  `InfoACE'  level  3,  and
+apply the function <Modify> (where <Modify>  is  just  the  identity
 map/function for the first two forms) until a ``chomped'' line  <line>
 for which `<IsMyLine>( <Modify>(<line>)  )'  is  true.  `ACEReadUntil'
 returns the list of <Modify>-ed ``chomped'' lines read.

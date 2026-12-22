@@ -97,8 +97,7 @@ explains how to use the ACE binary (i.e. the C program that is interfaced
 with by the package from within GAP) as a stand-alone.
 
 The `src` subdirectory contains a copy of the C source code for ACE.  The
-only modification are those listed in  src/CHANGES.  In  particular,  the
-the following bug was fixed on 25 February, 2001.
+only modifications are those listed in  src/CHANGES.  In  particular,  the following bug was fixed on 25 February, 2001.
 
 A bug was  discovered  in  ACE  3.000  on  22  December,  2000  that  was
 particularly manifested by the Linux gcc compilers listed below. The  bug
@@ -110,7 +109,7 @@ ACE has been compiled successfully with the following C compiler:
 
    gcc version 4.8.4 (Ubuntu 4.8.4-2ubuntu1~14.04.1)
 
-and is presumed to compile with any modern version of C compiler.
+and is presumed to compile with any modern version of a C compiler.
 
 If you encounter problems with the ACE binary, please contact one of  the
 C code authors:  George  Havas  <havas@itee.uq.edu.au>  or  Colin  Ramsay

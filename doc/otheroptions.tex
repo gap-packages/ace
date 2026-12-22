@@ -49,7 +49,7 @@ It then turns `asis' on and `messages' off  (i.e.~sets  `messages'  to
 The maximum and minimum values attained by `m' (the maximum number  of
 coset numbers defined at any stage) and `t' (the total number of coset
 numbers defined) are tracked, and each time a new ``record'' is found,
-the relators  used  and  the  summary  result  line  is  printed.  See
+the relators  used  and  the  summary  result  line  are  printed.  See
 Appendix~"The Meanings of ACE's output messages" for a  discussion  of
 the statistics `m' and `t'. To observe these messages either  set  the
 `InfoLevel' of `InfoACE' to 3 or non-interactively you can peruse  the
@@ -314,7 +314,7 @@ subgroup generators; i.e., forces coset `<val>' to coincide with coset
 Enforce `r'andom `c'oincidences; <val> and <attempts> must be positive
 integers.
 
-This option attempts upto <attempts> (or,  in  the  first  and  second
+This option attempts up to <attempts> (or,  in  the  first  and  second
 forms, 8) times to find nontrivial subgroups with index a multiple  of
 <val> by repeatedly making random coset numbers coincident with  coset
 1 and seeing what happens. The starting coset table must be non-empty,
@@ -561,7 +561,7 @@ integer in the range 0 to 5.
 No argument, or `<val> = 0', prints out the `Group Name', the  group's
 `relators', `Subgroup Name' and the subgroup's `generators'. If `<val>
 = 1', then the `Group Generators' and the current setting of the ``run
-parameters'' is also  printed.  The  printout  is  the  same  as  that
+parameters'' are also  printed.  The  printout  is  the  same  as  that
 produced at the start of a run  when  option  `messages'  (see~"option
 messages") is non-zero. Also, <val> equal to 2, 3, 4, or 5  print  out
 just the `Group Name', just the group's `relators', just the `Subgroup
@@ -688,7 +688,7 @@ Standardisation Schemes"). (Shortest abbreviation: `st'.)
 
 For a given ordering of the generators in the columns of the table, it
 produces a canonical numbering of the cosets. This function  does  not
-display the new table; use the `print' (see~"option print") for  that.
+display the new table; use the `print' option (see~"option print") for  that.
 Such a table has the property that a scan of the  successive  rows  of
 the *body* of the table row by row, from  left  to  right,  encounters
 previously unseen cosets in numeric order.

@@ -159,12 +159,12 @@ non-orthogonal nature of {\ACE}'s options.
 Each of `ACECosetTableFromGensAndRels' and `ACECosetTable'  calls  the
 {\ACE} binary and, if successful, returns a standard coset table, as a
 {\GAP} list of  lists.  At  the  time  of  writing,  two  coset  table
-standardisations schemes were possible: `lenlex' and `semilenlex' (see
+standardisation schemes were possible: `lenlex' and `semilenlex' (see
 Section~"Coset Table Standardisation Schemes"). The user  may  control
 which standardisation scheme is used by selecting either the  `lenlex'
 (see~"option  lenlex")  or  `semilenlex'   (see~"option   semilenlex")
 option;  otherwise  the  table  is  standardised according to {\GAP}'s
-the  value  of  `CosetTableStandard'  (which  by default is `lenlex').
+value  of  `CosetTableStandard'  (which  by default is `lenlex').
 We provide  `IsACEStandardCosetTable'  (see~"IsACEStandardCosetTable")
 to determine whether a table (list of lists) is standard  relative  to
 {\GAP}'s default standardisation scheme, or with the  use  of  options
@@ -208,7 +208,7 @@ In computing  the  coset  table,  `ACECosetTableFromGensAndRels'  must
 first do a coset enumeration (which is where {\ACE} comes in!). If the
 coset enumeration does not finish in the preset limits a  `break'-loop
 is entered,  unless  the  `incomplete'  (see~"option  incomplete")  or
-`silent' (see~"option silent") options is set. In  the  event  that  a
+`silent' (see~"option silent") option is set. In  the  event  that  a
 `break'-loop is entered, don't despair or be frightened  by  the  word
 `Error'; by tweaking {\ACE}'s options via the `SetACEOptions' function
 that becomes available in the `break'-loop and then  typing  `return;'
@@ -353,7 +353,7 @@ Essentially, `IsACEStandardCosetTable'  extends  the  {\GAP}  function
 Users who wish their coset tables  to  use  `ACECosetTable'  with  the
 `lenlex'    (see~"option     lenlex")     option,     which     causes
 `lenlex' standardisation to occur at the {\ACE} (rather  than  {\GAP})
-level, should be aquainted with the following function.
+level, should be acquainted with the following function.
 
 \atindex{IsACEGeneratorsInPreferredOrder}%
 {@\noexpand`IsACEGeneratorsInPreferredOrder'!non-interactive}
@@ -844,7 +844,7 @@ which  demonstrates  rather  nicely  how  one  can  use  the  function
 
 We  also  wish  to  acknowledge the contribution of Charles Sims.  The
 inclusion of the `incomplete' (see "option incomplete")  and  `lenlex'
-(see~"option lenlex") options, were made in response  to  requests  to
+(see~"option lenlex") options, was made in response  to  requests  to
 the  {\GAP}  developers  to  include  such  options  for  coset  table
 functions. Also, the definition of `lenlex' standardisation  of  coset
 tables (see Section~"Coset Table Standardisation Schemes"), is due  to
